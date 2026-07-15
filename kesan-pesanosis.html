@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kesan & Pesan OSIS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:700px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+h1{
+    margin-bottom:30px;
+    color:#333;
+}
+
+button{
+    width:180px;
+    padding:12px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#4facfe;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1f8fff;
+    transform:scale(1.05);
+}
+
+.box{
+    display:none;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    background:#f3f3f3;
+    animation:muncul .5s;
+}
+
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Kesan & Pesan Untuk OSIS</h1>
+
+<button onclick="kesan()">Kesan</button>
+
+<button onclick="pesan()">Pesan</button>
+
+<div id="kesanBox" class="box">
+<h2>Kesan</h2>
+<p>
+Selama mengikuti MPLS ini, saya merasa sangat senang dan bersyukur di bimbing oleh Kakak-kakak OSIS. kakak semua sangat sabar, ramah, dan tidak lelah mengatur kami yang agak susah di atur dan ramah dalam menjawab pertanyaan kami yang masih awam. Arahan dan perhatian dari kakak sekalian membuat lingkungan baru sekolah ini terasa hangat dan tidak menakutkan seperti yang saya bayangkan sebelumnya
+</p>
+</div>
+
+<div id="pesanBox" class="box">
+<h2>Pesan</h2>
+<p>
+Terimakasih atas kerja keras, dedikasi, dan kesabaran Kakak-kakak OSIS dalam mendampingi kami. Semoga kerja keras Kakak-kakak sekalian di balas dengan kebaikan yang melimpah. Tetaplah menjadi OSIS yang solid, menginspirasi, dan ramah kepada semua murid yang ada di SMK 1 PALANGKARAYA ini. Sukses selalu untuk semua kegiatan OSIS kesepannya
+</p>
+</div>
+
+</div>
+
+<script>
+
+function kesan(){
+
+document.getElementById("kesanBox").style.display="block";
+document.getElementById("pesanBox").style.display="none";
+
+}
+
+function pesan(){
+
+document.getElementById("pesanBox").style.display="block";
+document.getElementById("kesanBox").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>
